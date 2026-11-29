@@ -1,15 +1,17 @@
 class Solution {
     public int climbStairs(int n) {
+        int[] dp = new int[n + 1];
+        Arrays.fill(dp, -1);
+        return count(n, dp);
+    }
+    public int count(int n, int[] dp){
         if(n <= 2){
             return n;
         }
-        int first = 1;
-        int second = 2;
-        for(int i = 3; i<=n; i++){
-            int third = first + second;
-            first = second;
-            second = third;
+        if(dp[n] != -1){
+            return dp[n];
         }
-        return second;
-    }    
+        dp[n] = count(n-1, dp) + count(n-2, dp);
+        return dp[n];
+    }
 }
