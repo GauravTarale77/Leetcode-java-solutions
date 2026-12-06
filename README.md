@@ -696,6 +696,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0389-find-the-difference) |
+| [0461-hamming-distance](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0461-hamming-distance) |
 | [0868-binary-gap](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0868-binary-gap) |
 | [1386-cinema-seat-allocation](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
