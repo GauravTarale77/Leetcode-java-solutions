@@ -704,6 +704,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0461-hamming-distance](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0476-number-complement) |
 | [0477-total-hamming-distance](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0477-total-hamming-distance) |
+| [0693-binary-number-with-alternating-bits](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0693-binary-number-with-alternating-bits) |
 | [0868-binary-gap](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0868-binary-gap) |
 | [1386-cinema-seat-allocation](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
