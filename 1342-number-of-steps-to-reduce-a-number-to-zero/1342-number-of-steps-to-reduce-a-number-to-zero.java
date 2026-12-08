@@ -3,12 +3,11 @@ class Solution {
         int ans = 0;
 
         while(num > 0){
+            ans++;
             if(num % 2 == 0){
                 num /= 2;
-                ans++;
             }else{
                 num -= 1;
-                ans++;
             }
         }
         return ans;
