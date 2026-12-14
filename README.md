@@ -245,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0152-maximum-product-subarray](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0152-maximum-product-subarray) |
 | [0338-counting-bits](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0338-counting-bits) |
+| [0392-is-subsequence](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0392-is-subsequence) |
 | [0486-predict-the-winner](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0678-valid-parenthesis-string) |
@@ -377,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0392-is-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -505,6 +507,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0392-is-subsequence](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0455-assign-cookies) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
