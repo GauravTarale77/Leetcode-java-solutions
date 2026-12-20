@@ -31,8 +31,6 @@ class Solution {
                 }
             }
         }
-
-        
         return ans;
     }
 }
