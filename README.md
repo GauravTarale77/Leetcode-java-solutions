@@ -330,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0836-rectangle-overlap](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0877-stone-game) |
@@ -580,6 +581,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/1254-number-of-closed-islands) |
@@ -595,6 +597,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -773,6 +776,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0461-hamming-distance](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0476-number-complement) |
 | [0477-total-hamming-distance](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0477-total-hamming-distance) |
+| [0672-bulb-switcher-ii](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0693-binary-number-with-alternating-bits) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0868-binary-gap](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0868-binary-gap) |
