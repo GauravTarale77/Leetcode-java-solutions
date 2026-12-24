@@ -320,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0371-sum-of-two-integers) |
@@ -1004,4 +1005,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
