@@ -23,6 +23,7 @@ class Solution {
                     temp.add(nums[k]);
 
                     ans.add(temp);
+
                     j++;
                     k--;
                     while(j < k && nums[j - 1] == nums[j]) j++;
