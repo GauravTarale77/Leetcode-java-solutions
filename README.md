@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -406,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0067-add-binary) |
+| [0079-word-search](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0125-valid-palindrome) |
 | [0179-largest-number](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0179-largest-number) |
@@ -592,6 +594,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0079-word-search) |
 | [0672-bulb-switcher-ii](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -664,6 +667,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0090-subsets-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0301-remove-invalid-parentheses) |
@@ -886,6 +890,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0048-rotate-image) |
+| [0079-word-search](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0079-word-search) |
 | [0835-image-overlap](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/GauravTarale77/Leetcode-java-solutions/tree/master/1267-count-servers-that-communicate) |
